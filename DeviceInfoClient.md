@@ -1,4 +1,3 @@
-# DeviceInfoClient
 ## Description
 
 The DeviceInfoClient interacts with the DeviceInfo-service of the Fritz!Box or devices of other vendors implementing the service.
