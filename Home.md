@@ -19,5 +19,5 @@ OnlineMonitorInfo monitor = await client.GetOnlineMonitorAsync(0);
 
 ## API Description
 
-[[DeviceInfoClient|DeviceInfoClient]]
-[[DeviceConfigClient|DeviceConfigClient]]
+* [[DeviceInfoClient|DeviceInfoClient]]
+* [[DeviceConfigClient|DeviceConfigClient]]
