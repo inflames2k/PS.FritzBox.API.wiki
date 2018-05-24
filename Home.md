@@ -16,3 +16,7 @@ client.Password = "mysecret";
 
 OnlineMonitorInfo monitor = await client.GetOnlineMonitorAsync(0);
 ```
+
+## API Description
+
+[[DeviceInfoClient|DeviceInfoClient]]
