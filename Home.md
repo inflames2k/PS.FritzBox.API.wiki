@@ -14,5 +14,5 @@ WANCommonInterfaceConfigClient client = new WANCommonInterfaceConfigClient("http
 client.UserName = "inflames2k";
 client.Password = "mysecret";
 
-OnlineMonitorInfo monitor = await client.GetOnlineMonitor(0);
+OnlineMonitorInfo monitor = await client.GetOnlineMonitorAsync(0);
 ```
