@@ -12,7 +12,7 @@ The method GetDeviceInfoAsync calls the soap action "GetInfo" of the DeviceInfo-
 Usage example:
 ```c#
 DeviceInfoClient client = new DeviceInfoClient ("https://fritz.box", 10000, username, password);
-DeviceInfo info = await await client.GetDeviceInfoAsync();
+DeviceInfo info = await client.GetDeviceInfoAsync();
 ```
 
 ### GetDeviceLogAsync
