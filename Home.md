@@ -17,7 +17,7 @@ if(devices.Count() > 0)
     var device = devices.First();
     ConnectionSettings settings = new ConnectionSettings()
     {
-       UserName = "inflames2k;
+       UserName = "inflames2k";
        Password = "secret";
     };
 
