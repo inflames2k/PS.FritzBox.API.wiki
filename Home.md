@@ -21,7 +21,7 @@ if(devices.Count() > 0)
        Password = "secret";
     };
 
-    var client = device.GetServiceClient<WANCommonInterfaceConfigClient>(settings);
+    var client = await device.GetServiceClient<WANCommonInterfaceConfigClient>(settings);
     OnlineMonitorInfo monitor = await client.GetOnlineMonitorAsync(0);
 }
 ```
