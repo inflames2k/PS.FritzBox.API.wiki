@@ -25,6 +25,7 @@ if(devices.Count() > 0)
     OnlineMonitorInfo monitor = await client.GetOnlineMonitorAsync(0);
 }
 ```
+All service clients can be accessed by the FritzDevice using the method "GetServiceClient<T>()". If a client is not valid for the device (see http://fritz.box:49000/tr64desc.xml) an application exception will be thrown. To ensure the availability of a service client the method "ContainsService<T>()" can be used.
 
 ## API Description
 
