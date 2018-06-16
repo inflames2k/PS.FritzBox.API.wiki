@@ -10,11 +10,20 @@ The usage of the API is very simple. For each TR-064 interface there is a client
 A simple example for accessing the online monitor informations of the AVM Fritz!Box is:
 
 ```c#
-WANCommonInterfaceConfigClient client = new WANCommonInterfaceConfigClient("https://fritz.box", 10000);
-client.UserName = "inflames2k";
-client.Password = "mysecret";
+DeviceLocator locator = new DeviceLocator();
+var devices = await locater.DiscoverAsync();
+if(devices.Count() > 0)
+{
+    var device = devices.First();
+    ConnectionSettings settings = new ConnectionSettings()
+    {
+       UserName = "inflames2k;
+       Password = "secret";
+    };
 
-OnlineMonitorInfo monitor = await client.GetOnlineMonitorAsync(0);
+    var client = device.GetServiceClient<WANCommonInterfaceConfigClient>(settings);
+    OnlineMonitorInfo monitor = await client.GetOnlineMonitorAsync(0);
+}
 ```
 
 ## API Description
